@@ -1,1 +1,1 @@
-g
+print("hola desde main")
